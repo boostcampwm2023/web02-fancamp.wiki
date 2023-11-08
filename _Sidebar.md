@@ -9,5 +9,7 @@ Project
 멘토링 회의록
 --- 
 
-팀 회고
---- 
+미팅 기록
+---
+- [데일리 스크럼](https://coli-pasta.notion.site/3e5118a7f75c4898a72cd780d56488ee?v=0369984b51b346f392162568f4c605f7&pvs=4)
+- [팀 회고](https://www.notion.so/coli-pasta/eeed2a50e8864bd0bbe6b4c73825437c)
