@@ -11,3 +11,4 @@ Records
 - [데일리 스크럼](https://coli-pasta.notion.site/3e5118a7f75c4898a72cd780d56488ee?v=0369984b51b346f392162568f4c605f7&pvs=4)
 - [팀 회고](https://www.notion.so/coli-pasta/eeed2a50e8864bd0bbe6b4c73825437c)
 - 멘토링 회의록
+    - [1주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-%ED%9A%8C%EC%9D%98%EB%A1%9D-1%EC%A3%BC-%EC%B0%A8)
