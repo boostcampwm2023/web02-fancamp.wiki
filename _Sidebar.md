@@ -1,3 +1,5 @@
+🏕️ fancamp
+
 노션 링크
 ---
 - [팀 그라운드 룰](https://coli-pasta.notion.site/6a0fbe6e9c2e4be08cf017ace375e9ec?pvs=4)
