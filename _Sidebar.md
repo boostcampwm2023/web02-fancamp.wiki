@@ -13,7 +13,7 @@
 
 개발일지
 ---
-
+- [🤔기술 선정 이유](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 
 문서
 ---
