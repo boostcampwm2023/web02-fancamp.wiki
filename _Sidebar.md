@@ -25,7 +25,7 @@
 </details>
 
 <details>
-<summary>회고록</summary>
+<summary>🐣회고록</summary>
 <ul>
     <li>[1주차]
 <ul>
