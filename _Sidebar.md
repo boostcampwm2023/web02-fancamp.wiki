@@ -43,6 +43,7 @@
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.15%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.15] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.16%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.16] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A5%5B11.17%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐥[11.17] 주간 회고록]</a></li>
+<li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8">[🐥[2주차] 개인 회고록]</a></li>
 </ul>
     </li>
     <li>[3주차]
@@ -52,7 +53,9 @@
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.22%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.22] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.23%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.23] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A5%5B11.24%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐥[11.24] 주간 회고록]</a></li>
+<li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">[🐥[3주차] 개인 회고록]</a></li>
 </ul>
+
     </li>
     <li>[4주차]
 <ul>
@@ -61,6 +64,7 @@
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.29%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.29] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B11.30%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[11.30] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A5%5B12.01%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐥[12.01] 주간 회고록]</a></li>
+<li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8">[🐥[4주차] 개인 회고록]</a></li>
 </ul>
     </li>
     <li>[5주차]
@@ -70,6 +74,7 @@
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B12.06%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[12.06] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A3%5B12.07%5D-%EC%9D%BC%EC%9D%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐣[12.07] 일일 회고록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A5%5B12.08%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐥[12.08] 주간 회고록]</a></li>
+<li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8">[🐥[5주차] 개인 회고록]</a></li>
 </ul>
     </li>
 </ul>
@@ -81,8 +86,3 @@
     - [3주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-3%EC%A3%BC%EC%B0%A8)
     - [4주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-4%EC%A3%BC%EC%B0%A8)
     - [5주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-5%EC%A3%BC%EC%B0%A8)
-- 주간 개인 회고
-    - [2주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-2%EC%A3%BC%EC%B0%A8)
-    - [3주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8)
-    - [4주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-4%EC%A3%BC%EC%B0%A8)
-    - [5주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-5%EC%A3%BC%EC%B0%A8)
