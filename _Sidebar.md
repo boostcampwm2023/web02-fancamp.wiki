@@ -2,18 +2,22 @@
 
 규칙
 ---
-- [그라운드 룰](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
-- [깃허브 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [코드 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [지라 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/JIRA-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🌱 그라운드 룰](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [🐈‍⬛ 깃허브 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [🤝 코드 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [💙 지라 컨벤션](https://github.com/boostcampwm2023/web02-fancamp/wiki/JIRA-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 프로젝트
 ---
-
+- [🤗 기능 소개](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B8%B0%EB%8A%A5-%EC%86%8C%EA%B0%9C)
+- [📜 API 명세](https://github.com/boostcampwm2023/web02-fancamp/wiki/API-%EB%AA%85%EC%84%B8)
+- [📝 ERD]()
+- [💙 Jira](https://github.com/boostcampwm2023/web02-fancamp/wiki/JIRA)
+- [☎️ 프-벡 콜센터]()
 
 개발일지
 ---
-- [🤔기술 선정 이유](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
+- [🤔 기술 선정 이유](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 
 문서
 ---
@@ -30,7 +34,7 @@
 </details>
 
 <details>
-<summary>🐣회고록</summary>
+<summary>🐣 회고록</summary>
 <ul>
     <li>[1주차]
 <ul>
@@ -85,7 +89,7 @@
 </details>
 
 <details>
-<summary>💡회의록</summary>
+<summary>💡 회의록</summary>
 <ul>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-3%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 3일] 회의록]</a></li>
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-6%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 6일] 회의록]</a></li>
