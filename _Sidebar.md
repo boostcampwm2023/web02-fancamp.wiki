@@ -55,7 +55,6 @@
     <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%90%A5%5B11.24%5D-%EC%A3%BC%EA%B0%84-%ED%9A%8C%EA%B3%A0%EB%A1%9D">[🐥[11.24] 주간 회고록]</a></li>
 <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%A3%BC%EA%B0%84-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0-3%EC%A3%BC%EC%B0%A8">[🐥[3주차] 개인 회고록]</a></li>
 </ul>
-
     </li>
     <li>[4주차]
 <ul>
