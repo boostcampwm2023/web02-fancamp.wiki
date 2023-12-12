@@ -79,6 +79,20 @@
 </ul>
 </details>
 
+<details>
+<summary>💡회의록</summary>
+<ul>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-3%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 3일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-6%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 6일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-7%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 7일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-9%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 9일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-10%E2%80%9011%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 10-11일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-15%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 15일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-20%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 20일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B11%EC%9B%94-29%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[11월 29일] 회의록]</a></li>
+    <li><a href="https://github.com/boostcampwm2023/web02-fancamp/wiki/%F0%9F%92%A1%5B12%EC%9B%94-11%EC%9D%BC%5D-%ED%9A%8C%EC%9D%98%EB%A1%9D">[💡[12월 11일] 회의록]</a></li>
+</ul>
+</details>
 
 - 스프린트 계획
     - [2주차](https://github.com/boostcampwm2023/web02-fancamp/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-2%EC%A3%BC%EC%B0%A8)
