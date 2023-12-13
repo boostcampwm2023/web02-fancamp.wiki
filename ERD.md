@@ -50,3 +50,4 @@
     
     `23.12.13` - 최종본. 포스트와 댓글 번역 추가.
     
+    ![Untitled](https://github.com/boostcampwm2023/web02-fancamp/assets/99123542/e528278b-6714-483c-bbba-4c3aa8c8f758)
